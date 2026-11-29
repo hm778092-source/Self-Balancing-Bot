@@ -1,5 +1,7 @@
 # Self Balancing Bot 🤖
+# Self Balancing Bot 🤖
 
+![Self Balancing Bot](./Image.jpg)
 ### Hardware 🛠️
  - MPU6050 (For tilt angle)
  - L293D (Motors Driver)
